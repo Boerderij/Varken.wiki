@@ -1,6 +1,6 @@
 ## Welcome to the Varken Wiki!
 
-Need to know how to install Tautulli?
+Need to know how to install Varken?
 * [[Installation]]
 
 Something isn't working properly?
