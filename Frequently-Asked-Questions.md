@@ -24,6 +24,7 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 #### <a id="general-q3">Q:</a> How do I enable debug logging?
 **A:** You can enable debug by adding `--debug` to the command line when starting Varken. For docker images, use the environment variable `DEBUG=True`.
 
+
 ### Grafana
 
 #### <a id="grafana-q1">Q:</a> I imported the dashboard and it's all blank!
