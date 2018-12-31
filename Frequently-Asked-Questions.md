@@ -4,6 +4,8 @@
 
 * [After updating X module stopped working!](#general-q1)
 * [Where can I find the official Grafana dashboard?](#general-q2)
+* [How do I enable debug logging?](#general-q3)
+
 
 ## Grafana
 
@@ -18,6 +20,9 @@
 **A:** You can find them on the [Grafana Site](https://grafana.com/dashboards?search=Varken%20%5BOfficial%5D).
 
 Note: Grafana is used in our examples but not required, nor packaged as part of Varken. Panel examples now exist in both nightly and tagged releases hosted on grafana.com (link above). 
+
+#### <a id="general-q3">Q:</a> How do I enable debug logging?
+**A:** You can enable debug by adding `--debug` to the command line when starting Varken. For docker images, use the environment variable `DEBUG=True`.
 
 ### Grafana
 
