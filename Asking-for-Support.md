@@ -26,7 +26,9 @@ _Filename: `varken.log`_
 
 Varken already sanitizes tokens, urls, and API keys from this log, leaving the following potentially sensitive information in there:
 * Tautulli Module - Coordinates (Debug Mode Only)
+    * GeoIP2 Lite DB is purposefully inaccurate so there should be no concern of exact locations. 
 * Tautulli Module - Location of a stream (Debug Mode Only)
+    * GeoIP2 Lite DB is purposefully inaccurate so there should be no concern of exact locations. 
 * Tautulli Module - Usernames (Debug Mode Only)
     * Especially if your users leave them as email addresses
 
