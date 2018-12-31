@@ -6,10 +6,10 @@
 * [Where can I find the official Grafana dashboard?](#general-q2)
 * [How do I enable debug logging?](#general-q3)
 
-
 ## Grafana
 
 * [I imported the dashboard and it's all blank!](#grafana-q1)
+* [Are 3rd party dashboards supported?](#grafana-q2)
 
 ### General
 
