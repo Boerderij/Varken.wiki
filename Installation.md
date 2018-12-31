@@ -7,6 +7,17 @@
 * [Linux](#linux)
 * [Docker](#docker)
 
+### Grafana:
+
+[Official Example Dashboards](https://grafana.com/dashboards?search=Varken%20%5BOfficial%5D)
+
+1. Use the link above, then click on your desired dashboard version
+1. Click `Copy ID to Clipboard`
+1. In Grafana, click your dashboards menu dropdown, and then click `Import dashboard`
+1. Paste the ID into the `Grafana.com Dashboard` field and then click into empty space on the screen. (This should change the screen to show `Importing Dashboard from Grafana.com`
+1. Select your Varken datasource name in the dropdown labeled `Varken`
+1. Click Import!
+
 
 ## Linux
 
