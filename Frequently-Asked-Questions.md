@@ -5,6 +5,9 @@
 * [After updating X module stopped working!](#general-q1)
 * [Where can I find the official Grafana dashboard?](#general-q2)
 
+## Grafana
+
+* [I imported the dashboard and it all blank!](#grafana-q1)
 
 ### General
 
@@ -15,3 +18,12 @@
 **A:** You can find them on the [Grafana Site](https://grafana.com/dashboards?search=Varken%20%5BOfficial%5D).
 
 Note: Grafana is used in our examples but not required, nor packaged as part of Varken. Panel examples now exist in both nightly and tagged releases hosted on grafana.com (link above). 
+
+### Grafana
+
+#### <a id="general-q1">Q:</a> I imported the dashboard and it all blank!
+**A:** You are missing one or both of the add on panels. 
+
+[Pie Chart](https://grafana.com/plugins/grafana-piechart-panel/installation) - `grafana-cli plugins install grafana-piechart-panel`
+
+[World Map](https://grafana.com/plugins/grafana-worldmap-panel/installation) - `grafana-cli plugins install grafana-worldmap-panel`
