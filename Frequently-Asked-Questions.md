@@ -7,7 +7,7 @@
 
 ## Grafana
 
-* [I imported the dashboard and it all blank!](#grafana-q1)
+* [I imported the dashboard and it's all blank!](#grafana-q1)
 
 ### General
 
@@ -21,7 +21,7 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 
 ### Grafana
 
-#### <a id="grafana-q1">Q:</a> I imported the dashboard and it all blank!
+#### <a id="grafana-q1">Q:</a> I imported the dashboard and it's all blank!
 **A:** You are missing one or both of the add on panels. 
 
 [Pie Chart](https://grafana.com/plugins/grafana-piechart-panel/installation) - `grafana-cli plugins install grafana-piechart-panel`
