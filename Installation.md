@@ -12,25 +12,25 @@
 
 Varken will be installed to `/opt/Varken`.
 
-* Open a terminal
-* Install Git
-  * Ubuntu/Debian: `sudo apt-get install git-core`
-  * Fedora: `sudo yum install git`
-* Install python3.6.7+ if needed on your system
-* Type: `cd /opt`
-* Type: `git clone https://github.com/Boerderij/Varken.git`
-* Optional:
-  * Ubuntu/Debian: `sudo addgroup varken && sudo adduser --system --no-create-home varken --ingroup varken`
-  * CentOS/Fedora: `sudo adduser --system --no-create-home varken`
-* Type: `cd Varken`
-* Type: `/usr/bin/python3 -m venv /opt/Varken/varken-venv` to create the virtual environment for Varken
-* Type: `/opt/Varken/varken-venv/bin/python -m pip install -r requirements.txt` to install requred python modules.
-* Type: `cp /opt/Varken/data/varken.example.ini /opt/Varken/data/varken.ini` to create your initial config file
-* Type: `nano /opt/Varken/data/varken.ini`. Make the appropriate changes to varken.ini
-* Type: `sudo chown varken:varken -R /opt/Varken` if you created a user for running Varken.
-* Type: `/opt/Varken/varken-venv/bin/python /opt/Varken/Varken.py
+1. Open a terminal
+1. Install Git
+   * Ubuntu/Debian: `sudo apt-get install git-core`
+   * Fedora: `sudo yum install git`
+1. Install python3.6.7+ if needed on your system
+1. Type: `cd /opt`
+1. Type: `git clone https://github.com/Boerderij/Varken.git`
+1. **Optional**:
+    * Ubuntu/Debian: `sudo addgroup varken && sudo adduser --system --no-create-home varken --ingroup varken`
+    * CentOS/Fedora: `sudo adduser --system --no-create-home varken`
+1. Type: `cd Varken`
+1. Type: `/usr/bin/python3 -m venv /opt/Varken/varken-venv` to create the virtual environment for Varken
+1. Type: `/opt/Varken/varken-venv/bin/python -m pip install -r requirements.txt` to install requred python modules.
+1. Type: `cp /opt/Varken/data/varken.example.ini /opt/Varken/data/varken.ini` to create your initial config file
+1. Type: `nano /opt/Varken/data/varken.ini`. Make the appropriate changes to varken.ini
+1. Type: `sudo chown varken:varken -R /opt/Varken` if you created a user for running Varken.
+1. Type: `/opt/Varken/varken-venv/bin/python /opt/Varken/Varken.py
 ` to start Varken
-* To run Varken in the background on startup, refer to [Install as a daemon systemd example](https://github.com/Boerderij/Varken/blob/master/varken.systemd)
+1. To run Varken in the background on startup, refer to [Install as a daemon systemd example](https://github.com/Boerderij/Varken/blob/master/varken.systemd)
 
 ## Docker
 Example:
