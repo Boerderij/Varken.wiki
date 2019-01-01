@@ -6,3 +6,6 @@ Need to know how to install Varken?
 Something isn't working properly?
 * [[Asking for Support]]
 * [[Frequently Asked Questions]]
+
+What do all these config options even mean!?!?
+* [[Configuration]]
