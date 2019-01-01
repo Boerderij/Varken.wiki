@@ -1,0 +1,96 @@
+What do all these config options even do?!?
+
+## Common
+* `url = <hostname, ip, and/or port>`
+    * Example `url = instance.domain.tld:8181` 
+    * Note: For Influx, the port must be specified separately. 
+
+* `api = <api key for each instance>`
+    * Example `api = 3bdac5c83902675a1111e98a78b69a2222` 
+
+* `ssl = true/false`
+    * Example `ssl = true` 
+	* If you are communicating with an application (Tautulli, Sonarr, Radarr, etc.) over the internet. It is **HIGHLY** recommended that you enable `ssl`. You can get free certs from [Lets's Encrypt](https://letsencrypt.org/)
+
+* `verify_ssl = true/false`
+    * Example `verify_ssl = true` 
+	* If you are communicating with an application (Tautulli, Sonarr, Radarr, etc.) over the internet. It is **HIGHLY** recommended that you enable `verify_ssl`. You can get free certs from [Lets's Encrypt](https://letsencrypt.org/)
+
+## `[global]`
+* `sonarr_server_ids = <list of server ids>`
+    * Examples `sonarr_server_ids = 1,2`, `sonarr_server_ids = 1`
+    * To disable use `false` or `0`
+
+* `radarr_server_ids = <list of server ids>`
+    * Examples `radarr_server_ids = 1,2`, `radarr_server_ids = 1`
+    * To disable use `false` or `0`
+
+* `tautulli_server_ids = <list of server ids>`
+    * Examples `tautulli_server_ids = 1,2`, `tautulli_server_ids = 1`
+    * To disable use `false` or `0`
+
+* `ombi_server_ids = <list of server ids>`
+    * Examples `ombi_server_ids = 1,2`, `ombi_server_ids = 1`
+    * To disable use `false` or `0`
+
+* `ciscoasa_server_ids = <list of server ids>`
+    * Examples `ciscoasa_server_ids = 1,2`, `ciscoasa_server_ids = 1`
+    * To disable use `false` or `0`
+
+* `sickchill_server_ids = <list of server ids>` 
+    * Example `sickchill_server_ids = 1,2`, `sickchill_server_ids = 1`
+    * To disable use `false` or `0`
+
+## `[influxdb]`
+* `port = <port for influx>`
+    * Example `port = 8686` 
+
+* `username = <username>`
+    * Example `username = root` 
+
+* `password = <password>`
+    * Example `password = root` 
+
+
+## `[tautulli-<server ID>]`
+fallback_ip = 1.1.1.1
+get_activity = true
+get_activity_run_seconds = 30
+get_stats = true
+get_stats_run_seconds = 3600
+
+## `[sonarr-<server ID>]`
+missing_days = 7
+missing_days_run_seconds = 300
+future_days = 1
+future_days_run_seconds = 300
+queue = true
+queue_run_seconds = 300
+
+## `[radarr-<server ID>]`
+queue = true
+queue_run_seconds = 300
+get_missing = true
+get_missing_run_seconds = 300
+
+## `[ombi-<server ID>]`
+url = ombi.domain.tld
+apikey = xxxxxxxxxxxxxxxx
+ssl = false
+verify_ssl = false
+get_request_type_counts = true
+request_type_run_seconds = 300
+get_request_total_counts = true
+request_total_run_seconds = 300
+get_issue_status_counts = true
+issue_status_run_seconds = 300
+
+## `[sickchill-<server ID>]`
+get_missing = true
+get_missing_run_seconds = 300
+
+## `[ciscoasa-<server ID>]`
+username = cisco
+password = cisco
+outside_interface = WAN
+get_bandwidth_run_seconds = 300
