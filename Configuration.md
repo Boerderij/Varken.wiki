@@ -38,7 +38,7 @@ What do all these config options even do?!?
     * To disable use `false` or `0`
 
 * `sickchill_server_ids = <list of server ids>` 
-    * Example `sickchill_server_ids = 1,2`, `sickchill_server_ids = 1`
+    * Examples `sickchill_server_ids = 1,2`, `sickchill_server_ids = 1`
     * To disable use `false` or `0`
 
 ## `[influxdb]`
@@ -53,7 +53,10 @@ What do all these config options even do?!?
 
 
 ## `[tautulli-<server ID>]`
-fallback_ip = 1.1.1.1
+* `fallback_ip = <your wan IP>`
+    * Example `fallback_ip = 1.2.3.4`
+    * This is used when there is no public IP listed in Tautulli. This can happen when you are streaming locally. Set this to your public IP. You do not need to change this value if your IP changes. This is only for location lookups when there is a failure to determine a location. If your IP is dynamic this **does not have to be changed** every time. This is for a general location only. 
+
 get_activity = true
 get_activity_run_seconds = 30
 get_stats = true
