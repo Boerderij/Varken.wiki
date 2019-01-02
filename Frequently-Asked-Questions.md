@@ -5,6 +5,8 @@
 * [After updating X module stopped working!](#general-q1)
 * [Where can I find the official Grafana dashboard?](#general-q2)
 * [How do I enable debug logging?](#general-q3)
+* [Can I monitor multiple servers of X module?](#general-q4)
+
 
 ## Grafana
 
@@ -24,6 +26,8 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 #### <a id="general-q3">Q:</a> How do I enable debug logging?
 **A:** You can enable debug by adding `--debug` to the command line when starting Varken. For docker images, use the environment variable `DEBUG=True`.
 
+#### <a id="general-q4">Q:</a> Can I monitor multiple servers of X module?
+**A:** You sure can! Please see [[Configuration]] for more information. 
 
 ### Grafana
 
