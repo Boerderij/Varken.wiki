@@ -9,7 +9,7 @@
 
 1. Logs can be found in your data folder or via the console. The default log location is" typically `/opt/Varken/data/logs/varken.log`.
 1. Open the log file and **upload the text** by going to our [Log Bin](https://bin.cajun.pro).
-1. **Share the link** with support [Discord](https://tautulli.com/discord) by copying the URL of the page.
+1. **Share the link** with support on [Discord](https://tautulli.com/discord) by copying the URL of the page.
 
 If Varken is unable to start, then the `varken.log` file is located in the `data/logs` folder in the main Varken installation folder or by pulling the logs from the console.
 
