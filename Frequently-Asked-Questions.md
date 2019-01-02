@@ -24,7 +24,7 @@
 Note: Grafana is used in our examples but not required, nor packaged as part of Varken. Panel examples now exist in both nightly and tagged releases hosted on grafana.com (link above). 
 
 #### <a id="general-q3">Q:</a> How do I enable debug logging?
-**A:** You can enable debug by adding `--debug` to the command line when starting Varken. For docker images, use the environment variable `DEBUG=True`.
+**A:** You can enable debug by adding `--debug` to the command line when starting Varken. For docker images, use the environment variable `-e DEBUG=True`.
 
 #### <a id="general-q4">Q:</a> Can I monitor multiple servers of X module?
 **A:** You sure can! Please see [[Configuration]] for more information. 
