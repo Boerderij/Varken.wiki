@@ -1,4 +1,4 @@
-### This guide assume you have [Python 3.6.7+](https://www.python.org/downloads/release/python-367/) installed already.
+### This guide assumes you have [Python 3.6.7+](https://www.python.org/downloads/release/python-367/) installed already.
 
 ----
 
