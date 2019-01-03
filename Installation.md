@@ -43,7 +43,7 @@ Varken will be installed to `/opt/Varken`.
 ` to start Varken
 1. To run Varken in the background on startup, refer to [Install as a daemon systemd example](https://github.com/Boerderij/Varken/blob/master/varken.systemd)
 
-## Docker
+## Docker command-line
 Example:
 ```
 docker run -d \
@@ -59,9 +59,18 @@ docker run -d \
 * **nightly**
 * **release-tag** e.g. v1.0
 
-#### Upgrading with docker
+#### Upgrading with docker command-line
 ```sh
 docker stop varken
 docker rm varken
 # Run deploy command above
 ```
+
+## Docker Compose
+1. Install [docker-compose](https://docs.docker.com/compose/install/#prerequisites)
+1. Save the [docker-compose.yml](https://github.com/Boerderij/Varken/blob/nightly/docker-compose.yml) file.
+2. Make edits to at-least the volume paths and optionally anything else you need changed for your environment.  
+(I save all docker configs under `/opt/dockerconfigs`)  
+e.g. `/opt/dockerconfigs/grafana` & `/opt/dockerconfigs/varken` & `/opt/dockerconfigs/varken`
+3. Type `docker-compose up -f /path/to/docker-compose.yml` or if you are already in the folder just type `docker-compose up`
+4. Check that everything is running with `docker ps`
