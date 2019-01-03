@@ -6,6 +6,7 @@
 * [Where can I find the official Grafana dashboard?](#general-q2)
 * [How do I enable debug logging?](#general-q3)
 * [Can I monitor multiple servers of X module?](#general-q4)
+* [Can Varken import history from before it was installed?](#general-q5)
 
 
 ## Grafana
@@ -28,6 +29,9 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 
 #### <a id="general-q4">Q:</a> Can I monitor multiple servers of X module?
 **A:** You sure can! Please see [[Configuration]] for more information. 
+
+#### <a id="general-q5">Q:</a> Can Varken import history from before it was installed?
+**A:** No, Varken can only start logging history after it is installed and while it is running. 
 
 ### Grafana
 
