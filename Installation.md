@@ -72,5 +72,5 @@ docker rm varken
 2. Make edits to at-least the volume paths and optionally anything else you need changed for your environment.  
 (I save all docker configs under `/opt/dockerconfigs`)  
 e.g. `/opt/dockerconfigs/grafana` & `/opt/dockerconfigs/varken` & `/opt/dockerconfigs/varken`
-3. Type `docker-compose up -f /path/to/docker-compose.yml` or if you are already in the folder just type `docker-compose up`
+3. Type `docker-compose up -d -f /path/to/docker-compose.yml` or if you are already in the folder just type `docker-compose up -d`
 4. Check that everything is running with `docker ps`
