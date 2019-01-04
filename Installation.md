@@ -69,7 +69,7 @@ docker rm varken
 ## Docker Compose
 1. Install [docker-compose](https://docs.docker.com/compose/install/#prerequisites)
 1. Save the [docker-compose.yml](https://github.com/Boerderij/Varken/blob/nightly/docker-compose.yml) file.
-2. Make edits to at-least the volume paths and optionally anything else you need changed for your environment.  
+2. Make edits to at-least the volume paths/PUID/PGID/user variables and optionally anything else you need changed for your environment.  
 (I save all docker configs under `/opt/dockerconfigs`)  
 e.g. `/opt/dockerconfigs/grafana` & `/opt/dockerconfigs/varken` & `/opt/dockerconfigs/varken`
 3. Type `docker-compose up -d -f /path/to/docker-compose.yml` or if you are already in the folder just type `docker-compose up -d`
