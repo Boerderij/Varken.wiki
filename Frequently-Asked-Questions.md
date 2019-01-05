@@ -36,7 +36,7 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 ### Grafana
 
 #### <a id="grafana-q1">Q:</a> I imported the dashboard and it's all blank!
-**A:** You are missing one or both of the add on panels. 
+**A:** You are missing one or both of the add on panels. Or Grafana is out of date. Verify you are running the latest 5.x.
 
 [Pie Chart](https://grafana.com/plugins/grafana-piechart-panel/installation) - `grafana-cli plugins install grafana-piechart-panel`
 
