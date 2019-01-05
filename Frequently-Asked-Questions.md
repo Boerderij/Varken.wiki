@@ -35,7 +35,7 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 **A:** No, Varken can only start logging history after it is installed and while it is running. 
 
 #### <a id="general-q6">Q:</a> Varken is complaining about an invalid fallback IP for tautulli
-**A:** You need to set `fallback_ip` to your public ip address. This is easily found [here](https://ifconfig.co/). If you are worried about your dynamic public IP changing, please keep in mind that with the way ISPs assign your dynamic ip address leases, unless you were to turn your router off and have it off EXACTLY when your lease expires and for a while after that you will still obtain the same public IP. This is the nature of IP address leasing!
+**A:** You need to set `fallback_ip` to the public ip address of your plex server. This is easily found [here](https://ifconfig.co/). If you are worried about your dynamic public IP changing, please keep in mind that with the way ISPs assign your dynamic ip address leases, unless you were to turn your router off and have it off EXACTLY when your lease expires and for a while after that you will still obtain the same public IP. This is the nature of IP address leasing!
 
 ### Grafana
 
