@@ -25,7 +25,7 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 **A:** You can enable debug by adding `--debug` to the command line when starting Varken. For docker images, use the environment variable `-e DEBUG=True`.
 
 #### <a id="general-q4">Q:</a> Can I monitor multiple servers of X module?
-**A:** You sure can! Please see [[Configuration]] for more information. 
+**A:** You sure can! Please see [Configuration](https://github.com/Boerderij/Varken/wiki/Configuration#how-do-i-configure-multiple-servers) for more information. 
 
 #### <a id="general-q5">Q:</a> Can Varken import history from before it was installed?
 **A:** No, Varken can only start logging history after it is installed and while it is running. 
