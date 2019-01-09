@@ -2,7 +2,7 @@
 
 ----
 
-### Operating Systems:
+### Install Types:
 
 * [Linux](#linux)
 * [Docker](#docker)
