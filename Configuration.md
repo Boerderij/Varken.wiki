@@ -92,7 +92,6 @@
 	* Interval in which `get_stats` is called. 
 
 ## `[sonarr-<server ID>]`
-
 * `missing_days = <number of days>`
     * Example `missing_days = 7`
 	* Pulls missing episodes in the last X days from Sonarr.
@@ -107,9 +106,9 @@
 	* To disable set to `0`
 	* Pulls episodes that are slated for X days as well as their download state.
 
-* `get_stats_run_seconds = <time in seconds>`
-    * Example `get_stats_run_seconds = 3600`
-	* Interval in which `get_stats` is called. 
+* `future_days_run_seconds = <time in seconds>`
+    * Example `future_days_run_seconds = 300`
+	* Interval in which `future_days` is called. 
 
 * `queue = <true/false>`
     * Example `get_stats = true`
@@ -120,29 +119,69 @@
 	* Interval in which `queue` is called. 
 
 ## `[radarr-<server ID>]`
-queue = true
-queue_run_seconds = 300
-get_missing = true
-get_missing_run_seconds = 300
+* `queue = <true/false>`
+    * Example `get_stats = true`
+	* Pulls queue information from Radarr.
+
+* `queue_run_seconds = <time in seconds>`
+    * Example `queue_run_seconds = 300`
+	* Interval in which `queue` is called. 
+
+* `get_missing = <true/false>`
+    * Example `get_missing = true`
+	* Pulls missing movies from Radarr.
+
+* `get_missing_run_seconds = <time in seconds>`
+    * Example `get_missing_run_seconds = 300`
+	* Interval in which `get_missing` is called. 
 
 ## `[ombi-<server ID>]`
-url = ombi.domain.tld
-apikey = xxxxxxxxxxxxxxxx
-ssl = false
-verify_ssl = false
-get_request_type_counts = true
-request_type_run_seconds = 300
-get_request_total_counts = true
-request_total_run_seconds = 300
-get_issue_status_counts = true
-issue_status_run_seconds = 300
+* `get_request_type_counts = <true/false>`
+    * Example `get_request_type_counts = true`
+	* Pulls all requests, type of request, and status from Ombi. 
+
+* `request_type_run_seconds = <time in seconds>`
+    * Example `request_type_run_seconds = 300`
+	* Interval in which `get_request_type_counts` is called. 
+
+* `get_request_total_counts = <true/false>`
+    * Example `get_request_total_counts = true`
+	* Pulls request totals from Ombi. 
+
+* `request_total_run_seconds = <time in seconds>`
+    * Example `request_total_run_seconds = 300`
+	* Interval in which `get_request_total_counts` is called. 
+
+* `get_issue_status_counts = <true/false>`
+    * Example `get_issue_status_counts = true`
+	* Pulls issue totals from Ombi. 
+
+* `issue_status_run_seconds = <time in seconds>`
+    * Example `issue_status_run_seconds = 300`
+	* Interval in which `get_issue_status_counts` is called. 
 
 ## `[sickchill-<server ID>]`
-get_missing = true
-get_missing_run_seconds = 300
+* `get_missing = <true/false>`
+    * Example `get_missing = true`
+	* Pulls missing episodes from sickchill.
 
-## `[ciscoasa-<server ID>]`
-username = cisco
-password = cisco
-outside_interface = WAN
-get_bandwidth_run_seconds = 300
+* `get_missing_run_seconds = <time in seconds>`
+    * Example `get_missing_run_seconds = 300`
+	* Interval in which `get_missing` is called. 
+
+## `[unifi-<server ID>]`
+* `username = <username>`
+    * Example `username = ubnt` 
+
+* `password = <password>`
+    * Example `password = ubnt` 
+
+* `site = <site name>`
+    * Example `site = default` 
+
+* `usg_name = <usg name>`
+    * Example `usg_name = MyRouter` 
+
+* `get_usg_stats_run_seconds = <time in seconds>`
+    * Example `get_usg_stats_run_seconds = 300`
+	* Interval in which `usg_stats` is called. 
