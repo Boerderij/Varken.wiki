@@ -2,7 +2,6 @@
 
 ## General
 
-* [After updating X module stopped working!](#general-q1)
 * [Where can I find the official Grafana dashboard?](#general-q2)
 * [How do I enable debug logging?](#general-q3)
 * [Can I monitor multiple servers of X module?](#general-q4)
@@ -16,9 +15,6 @@
 * [Are 3rd party dashboards supported?](#grafana-q2)
 
 ### General
-
-#### <a id="general-q1">Q:</a> After updating X module stopped working!
-**A:** After some updates new config options are added. You can check the `varken.example.ini` or your logs for any missing config options. 
 
 #### <a id="general-q2">Q:</a> Where can I find the official Grafana dashboard?
 **A:** You can find them on the [Grafana Site](https://grafana.com/dashboards?search=Varken%20%5BOfficial%5D).
