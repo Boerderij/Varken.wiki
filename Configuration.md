@@ -1,3 +1,16 @@
+# Table of Contents
+
+* [How do I configure multiple servers?](#how-do-i-configure-multiple-servers)
+* [Common](#common)
+* [Global](#global)
+* [Influxdb](#influxdb)
+* [Tautulli](#tautulli-server-id)
+* [Sonarr](#sonarr-server-id)
+* [Radarr](#radarr-server-id)
+* [Ombi](#ombi-server-id)
+* [Sickchill](#sickchill-server-id)
+* [Unifi](#unifi-server-id)
+
 # How do I configure multiple servers?
 1. Multiple servers can be configured by defining more than one server ID in the global parameters.
     * Example `tautulli_server_ids = 1,2`
