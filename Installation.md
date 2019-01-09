@@ -6,6 +6,7 @@
 
 * [Linux](#linux)
 * [Docker](#docker)
+* [Docker Compose](#docker-compose)
 
 ### Grafana:
 
