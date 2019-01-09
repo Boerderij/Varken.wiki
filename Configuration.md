@@ -75,18 +75,49 @@
     * Example `fallback_ip = 1.2.3.4`
     * This is used when there is no public IP listed in Tautulli. This can happen when you are streaming locally. This is for location lookups only! **Set this to your public IP**. This is only for location lookups when there is a failure to determine a location. If your IP is dynamic this **does not have to be changed** every time. This is for a general location only. 
 
-get_activity = true
-get_activity_run_seconds = 30
-get_stats = true
-get_stats_run_seconds = 3600
+* `get_activity = <true/false>`
+    * Example `get_activity = true`
+	* Pulls stream information from Tautulli.
+
+* `get_activity_run_seconds = <time in seconds>`
+    * Example `get_activity_run_seconds = 30`
+	* Interval in which `get_activity` is called. 
+
+* `get_stats = <true/false>`
+    * Example `get_stats = true`
+	* Pulls library information from Tautulli.
+
+* `get_stats_run_seconds = <time in seconds>`
+    * Example `get_stats_run_seconds = 3600`
+	* Interval in which `get_stats` is called. 
 
 ## `[sonarr-<server ID>]`
-missing_days = 7
-missing_days_run_seconds = 300
-future_days = 1
-future_days_run_seconds = 300
-queue = true
-queue_run_seconds = 300
+
+* `missing_days = <number of days>`
+    * Example `missing_days = 7`
+	* Pulls missing episodes in the last X days from Sonarr.
+	* Note: No data will be displayed unless there are missing shows within the defined interval. Check Sonarr's calendar to verify what should be displayed. 
+
+* `missing_days_run_seconds = <time in seconds>`
+    * Example `get_stats_run_seconds = 300`
+	* Interval in which `missing_days` is called. 
+
+* `future_days = <number of days>`
+    * Example `future_days = 1`, `1` includes today. `2` would be today and tomorrow.
+	* To disable set to `0`
+	* Pulls episodes that are slated for X days as well as their download state.
+
+* `get_stats_run_seconds = <time in seconds>`
+    * Example `get_stats_run_seconds = 3600`
+	* Interval in which `get_stats` is called. 
+
+* `queue = <true/false>`
+    * Example `get_stats = true`
+	* Pulls queue information from Sonarr.
+
+* `queue_run_seconds = <time in seconds>`
+    * Example `queue_run_seconds = 300`
+	* Interval in which `queue` is called. 
 
 ## `[radarr-<server ID>]`
 queue = true
