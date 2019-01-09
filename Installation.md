@@ -5,7 +5,7 @@
 ### Install Types:
 
 * [Linux](#linux)
-* [Docker](#docker)
+* [Docker](#docker-command-line)
 * [Docker Compose](#docker-compose)
 
 ### Grafana:
