@@ -34,7 +34,7 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 **A:** You need to set `fallback_ip` to the public ip address of your plex server. This is easily found [here](https://ifconfig.co/). If you are worried about your dynamic public IP changing, please keep in mind that with the way ISPs assign your dynamic ip address leases, unless you were to turn your router off and have it off EXACTLY when your lease expires and for a while after that you will still obtain the same public IP. This is the nature of IP address leasing!
 
 #### <a id="general-q7">Q:</a> I get these weird python errors like `SyntaxError: invalid syntax` when I try and start Varken!?!
-**A:** Make sure you have the latest python 3.6 version of python installed. To check your python version use `python3 -V`
+**A:** Make sure you have the latest [Python 3.6.7+](https://www.python.org/downloads/release/python-367/) version of python installed. To check your python version use `python3 -V`
 
 ### Grafana
 
