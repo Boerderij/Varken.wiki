@@ -8,6 +8,7 @@
 * [Can Varken import history from before it was installed?](#general-q5)
 * [Varken is complaining about an invalid fallback IP for tautulli](#general-q6)
 * [I get these weird python errors like `SyntaxError: invalid syntax` when I try and start Varken!?!](#general-q7)
+* [I get `influxdb.exceptions.InfluxDBClientError: invalid name` when trying to run Varken!](#general-q8)
 
 ## Grafana
 
@@ -35,6 +36,9 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 
 #### <a id="general-q7">Q:</a> I get these weird python errors like `SyntaxError: invalid syntax` when I try and start Varken!?!
 **A:** Make sure you have the latest [Python 3.6.7+](https://www.python.org/downloads/release/python-367/) version of python installed. To check your python version use `python3 -V`
+
+#### <a id="general-q8">Q:</a> I get `influxdb.exceptions.InfluxDBClientError: invalid name` when trying to run Varken!
+**A:** If you created a user in influx for Varken to use it must have the permissions to create the database `Varken`.
 
 ### Grafana
 
