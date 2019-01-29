@@ -38,7 +38,7 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 **A:** Make sure you have the latest [Python 3.6.7+](https://www.python.org/downloads/release/python-367/) version of python installed. To check your python version use `python3 -V`
 
 #### <a id="general-q8">Q:</a> I get `influxdb.exceptions.InfluxDBClientError: invalid name` when trying to run Varken!
-**A:** If you created a user in influx for Varken to use it must have the permissions to create the database `Varken`.
+**A:** If you created a user in influx for Varken to use it must be able to create the database `Varken`.
 
 ### Grafana
 
