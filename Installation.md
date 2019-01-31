@@ -50,7 +50,7 @@ Varken will be installed to `/opt/Varken`.
 1. Search for Varken and click on `Click Here To Get More Results From DockerHub` 
     * Note: If you can’t see that link you need to enable additional dockerHub search results in CA Settings.
 1. Select boerderij/varken and add the PGID and PUID and mount the appdata folder to /config. 
-1. Click `Add another Path, Port, Variable, Label, or Device
+1. Click `Add another Path, Port, Variable, Label, or Device`
 1. Select `Variable`
 1. Type `TZ` in the key field. 
 1. Type the timezone in the value field ie. `America/Chicago`
