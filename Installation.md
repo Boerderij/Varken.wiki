@@ -7,6 +7,7 @@
 * [Linux](#linux)
 * [Docker](#docker-command-line)
 * [Docker Compose](#docker-compose)
+* [Unraid](#unraid)
 
 ### Grafana:
 
@@ -43,6 +44,17 @@ Varken will be installed to `/opt/Varken`.
 1. Type: `/opt/Varken/varken-venv/bin/python /opt/Varken/Varken.py
 ` to start Varken
 1. To run Varken in the background on startup, refer to [Install as a daemon systemd example](https://github.com/Boerderij/Varken/blob/master/varken.systemd)
+
+## Unraid
+
+1. Search for Varken and click on `Click Here To Get More Results From DockerHub` 
+    * Note: If you can’t see that link you need to enable additional dockerHub search results in CA Settings.
+1. Select boerderij/varken and add the PGID and PUID and mount the appdata folder to /config. 
+1. Click `Add another Path, Port, Variable, Label, or Device
+1. Select `Variable`
+1. Type `TZ` in the key field. 
+1. Type the timezone in the value field ie. `America/Chicago`
+
 
 ## Docker command-line
 Example:
