@@ -120,7 +120,7 @@
 	* Interval in which `future_days` is called. 
 
 * `queue = <true/false>`
-    * Example `get_stats = true`
+    * Example `queue = true`
 	* Pulls queue information from Sonarr.
 
 * `queue_run_seconds = <time in seconds>`
