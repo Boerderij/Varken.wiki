@@ -64,10 +64,6 @@
     * Examples `ombi_server_ids = 1,2`, `ombi_server_ids = 1`
     * To disable use `false` or `0`
 
-* `ciscoasa_server_ids = <list of server ids>`
-    * Examples `ciscoasa_server_ids = 1,2`, `ciscoasa_server_ids = 1`
-    * To disable use `false` or `0`
-
 * `sickchill_server_ids = <list of server ids>` 
     * Examples `sickchill_server_ids = 1,2`, `sickchill_server_ids = 1`
     * To disable use `false` or `0`
