@@ -1,7 +1,7 @@
 ## Welcome to the Varken Wiki!
 
 Need to know how to install Varken?
-* [[Installation]]
+* [Installation](Installation)
 
 Something isn't working properly?
 * [[Asking for Support]]
