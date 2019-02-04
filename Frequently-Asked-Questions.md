@@ -15,6 +15,10 @@
 * [I imported the dashboard and it's all blank!](#grafana-q1)
 * [Are 3rd party dashboards supported?](#grafana-q2)
 
+## UniFi
+
+* [I get a KeyError when enabling UniFi!](#unifi-q1)
+
 ### General
 
 #### <a id="general-q2">Q:</a> Where can I find the official Grafana dashboard?
@@ -56,6 +60,6 @@ Restart Grafana after installing the panels.
 
 ### UniFi
 
-#### <a id="unifi-q1">Q:</a> I get a KeyError when enabling UniFi
+#### <a id="unifi-q1">Q:</a> I get a KeyError when enabling UniFi!
 **A:** If your KeyError is the name of your device, then you more than likely have your site named improperly. If you renamed the default site, your site is still named "Default" (note the capital D). If you have a secondary site, it is a randomly generated string you can find on your controller under $DATA_DIR/sites (e.g. 89sdrv8sd). If your KeyError is for "loadavg_1" then you need to update your controller to atleast 5.9.29 and then ensure your USG has the newest firmware (After the update).
 
