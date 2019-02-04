@@ -53,3 +53,9 @@ Restart Grafana after installing the panels.
 
 #### <a id="grafana-q2">Q:</a> Are 3rd party dashboards supported?
 **A:** We do not support troubleshooting 3rd party dashboards. We do provide [Official Example Dashboards](https://github.com/Boerderij/Varken/wiki/Installation#grafana). We recommend that you import this dashboard and use it as an example if you wish to create your own custom dashboard. 
+
+### UniFi
+
+#### <a id="unifi-q1">Q:</a> I get a KeyError when enabling UniFi
+**A:** If your KeyError is the name of your device, then you more than likely have your site named improperly. If you renamed the default site, your site is still named "Default" (note the capital D). If you have a secondary site, it is a randomly generated string you can find on your controller under $DATA_DIR/sites (e.g. 89sdrv8sd). If your KeyError is for "loadavg_1" then you need to update your controller to atleast 5.9.29 and then ensure your USG has the newest firmware (After the update).
+
