@@ -5,7 +5,7 @@ Need to know how to install Varken?
 
 Something isn't working properly?
 * [Asking for Support](Asking-for-Support)
-* [Frequently Asked Questions](Frequently-Asked-Questions)
+* [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 
 What do all these config options even mean!?!?
 * [Configuration](Configuration)
