@@ -11,7 +11,7 @@
 
 ### Grafana:
 
-[Official Example Dashboards](https://grafana.com/dashboards?search=Varken%20%5BOfficial%5D)
+[Official Example Dashboards](https://grafana.com/dashboards?collector=Telegraf&search=Varken%20%5BOfficial%5D)
 
 1. Use the link above, then click on your desired dashboard version
 1. Click `Copy ID to Clipboard`
