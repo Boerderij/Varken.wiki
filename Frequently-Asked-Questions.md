@@ -19,6 +19,10 @@
 
 * [I get a KeyError when enabling UniFi!](#unifi-q1)
 
+## Influxdb
+
+* [How can i query influx to make sure there is data?](#influx-q1)
+
 ### General
 
 #### <a id="general-q2">Q:</a> Where can I find the official Grafana dashboard?
@@ -63,3 +67,7 @@ Restart Grafana after installing the panels.
 #### <a id="unifi-q1">Q:</a> I get a KeyError when enabling UniFi!
 **A:** If your KeyError is the name of your device, then you more than likely have your site named improperly. If you renamed the default site, your site is still named "Default" (note the capital D). If you have a secondary site, it is a randomly generated string you can find on your controller under $DATA_DIR/sites (e.g. 89sdrv8sd). If your KeyError is for "loadavg_1" then you need to update your controller to atleast 5.9.29 and then ensure your USG has the newest firmware (After the update).
 
+### Influxdb
+
+#### <a id="influx-q1">Q:</a> How can i query influx to make sure there is data?
+**A:** You can either use the web browser version hosted by AWS [here](http://influxui.s3-website-us-east-1.amazonaws.com/#/settings), or you can run the queries inside your influx instance directly
