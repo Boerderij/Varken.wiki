@@ -69,5 +69,5 @@ Restart Grafana after installing the panels.
 
 ### Influxdb
 
-#### <a id="influx-q1">Q:</a> How can i query influx to make sure there is data?
-**A:** You can either use the web browser version hosted by AWS with the [InfluxGUIBrowser](http://influxui.s3-website-us-east-1.amazonaws.com/#/settings), or you can run the queries inside your influx instance directly
+#### <a id="influx-q1">Q:</a> How can I query influx to make sure there is data?
+**A:** You can either use the web browser version hosted by AWS with the [InfluxGUIBrowser](http://influxui.s3-website-us-east-1.amazonaws.com/#/settings), or you can run the queries inside your influx instance directly. An example query would be `SELECT "stream_count" FROM "Tautulli" WHERE ("type" = 'current_stream_stats') AND time >= now() - 65s`.
