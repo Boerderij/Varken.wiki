@@ -21,7 +21,7 @@
 
 ## Influxdb
 
-* [How can i query influx to make sure there is data?](#influx-q1)
+* [How can I query influx to make sure there is data?](#influx-q1)
 
 ### General
 
