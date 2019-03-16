@@ -54,6 +54,7 @@ Varken will be installed to `/opt/Varken`.
 1. Select `Variable`
 1. Type `TZ` in the key field. 
 1. Type the timezone in the value field ie. `America/Chicago`
+1. Make the appropriate changes to the config for your enviorment. [[Configuration]]
 
 
 ## Docker command-line
