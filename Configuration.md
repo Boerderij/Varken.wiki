@@ -1,3 +1,5 @@
+## All configuration must be done in the `varken.ini` config file. Make sure to restart varken after any changes.
+
 # Table of Contents
 
 * [How do I configure multiple servers?](#how-do-i-configure-multiple-servers)
