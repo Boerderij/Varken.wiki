@@ -26,7 +26,7 @@
 ### General
 
 #### <a id="general-q2">Q:</a> Where can I find the official Grafana dashboard?
-**A:** You can find them on the [Grafana Site](https://grafana.com/dashboards?search=Varken%20%5BOfficial%5D).
+**A:** You can find them on the [Grafana Site](https://grafana.com/dashboards?category=databases&search=varken%20%5Bofficial%5D).
 
 Note: Grafana is used in our examples but not required, nor packaged as part of Varken. Panel examples now exist in both nightly and tagged releases hosted on grafana.com (link above). 
 
