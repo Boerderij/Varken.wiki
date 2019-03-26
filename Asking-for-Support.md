@@ -4,7 +4,7 @@
 * Analyzing your logs, you just might find the solution yourself!
 * **Search** the [Wiki](https://github.com/Boerderij/Varken/wiki) and [FAQs](https://github.com/Boerderij/Varken/wiki/Frequently-Asked-Questions).
 * If you have questions, feel free to ask them on [Discord](https://discord.gg/VjZ6qSM). Please include a link to your logs. See [How can I share my logs?](#how-can-i-share-my-logs) for more details.
-    * [Quick access to discord](http://cyborg.decreator.dev/channels/518970285773422592/530424560504537105/) (No app or account needed!)
+    * [Quick access to discord support](http://cyborg.decreator.dev/channels/518970285773422592/530424560504537105/). No app or account needed!
 
 ## How can I share my logs?
 
