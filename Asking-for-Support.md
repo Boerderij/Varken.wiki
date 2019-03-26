@@ -2,7 +2,7 @@
 * Make sure you have updated to the latest version. 
 * ["Have you tried turning it off and on again?"](https://www.youtube.com/watch?v=nn2FB1P_Mn8)
 * Analyzing your logs, you just might find the solution yourself!
-* **Search** the [Wiki](https://github.com/Boerderij/Varken/wiki) and [FAQs](https://github.com/Boerderij/Varken/wiki/Frequently-Asked-Questions).
+* **Search** the [Wiki](https://github.com/Boerderij/Varken/wiki), [FAQs](https://github.com/Boerderij/Varken/wiki/Frequently-Asked-Questions) and [Installation guides](https://github.com/Boerderij/Varken/wiki/Installation).
 * If you have questions, feel free to ask them on [Discord](https://discord.gg/VjZ6qSM). Please include a link to your logs. See [How can I share my logs?](#how-can-i-share-my-logs) for more details.
     * [Quick access to discord support](http://cyborg.decreator.dev/channels/518970285773422592/530424560504537105/). No app or account needed!
 
