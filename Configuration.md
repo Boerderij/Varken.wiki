@@ -188,7 +188,7 @@
     * Example `password = ubnt` 
 
 * `site = <site name>`
-    * Example `site = default` 
+    * Example `site = Default` 
 
 * `usg_name = <usg name>`
     * Example `usg_name = MyRouter` 
