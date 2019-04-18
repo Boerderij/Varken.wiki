@@ -34,7 +34,7 @@
 # Configuration details
 
 ## Common
-* `url = <hostname, ip, port, and/or baseurl>`
+* `url = <hostname/ip, port, and/or baseurl>`
     * Examples `url = instance.domain.tld:8181` or `url = instance.domain.tld:8181/baseURL`
     * Note: For Influx, the port must be specified separately. 
 
