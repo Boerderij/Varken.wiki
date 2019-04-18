@@ -70,7 +70,7 @@ docker run -d \
 
 #### Tags
 * **latest**
-* **nightly**
+* **develop**
 * **release-tag** e.g. v1.0
 
 #### Upgrading with docker command-line
