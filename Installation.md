@@ -82,7 +82,7 @@ docker rm varken
 
 ## Docker Compose
 1. Install [docker-compose](https://docs.docker.com/compose/install/#prerequisites)
-1. Save the [docker-compose.yml](https://github.com/Boerderij/Varken/blob/nightly/docker-compose.yml) file.
+1. Save the [docker-compose.yml](https://github.com/Boerderij/Varken/blob/master/docker-compose.yml) file.
 2. Make edits to at-least the volume paths/PUID/PGID/user variables and optionally anything else you need changed for your environment.  
 (I save all docker configs under `/opt/dockerconfigs`)  
 e.g. `mkdir /opt/dockerconfigs && cd /opt/dockerconfigs && mkdir grafana varken influxdb`
