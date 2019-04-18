@@ -35,7 +35,7 @@
 
 ## Common
 * `url = <hostname, ip, and/or port>`
-    * Example `url = instance.domain.tld:8181` 
+    * Examples `url = instance.domain.tld:8181` or `url = instance.domain.tld:8181/baseURL`
     * Note: For Influx, the port must be specified separately. 
 
 * `api = <api key for each instance>`
