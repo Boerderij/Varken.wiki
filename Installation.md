@@ -54,7 +54,7 @@ Varken will be installed to `/opt/Varken`.
 1. Select `Variable`
 1. Type `TZ` in the key field. 
 1. Type the timezone in the value field ie. `America/Chicago`
-1. Make the appropriate changes to the [[Configuration]] for your enviorment.
+1. Make the appropriate changes to the [[Configuration]] for your environment.
 
 
 ## Docker command-line
@@ -67,6 +67,8 @@ docker run -d \
   -e TZ=America/Chicago \
   boerderij/varken
 ```
+Make the appropriate changes to the [[Configuration]] for your environment.
+
 
 #### Tags
 * **latest**
@@ -83,8 +85,9 @@ docker rm varken
 ## Docker Compose
 1. Install [docker-compose](https://docs.docker.com/compose/install/#prerequisites)
 1. Save the [docker-compose.yml](https://github.com/Boerderij/Varken/blob/master/docker-compose.yml) file.
-2. Make edits to at-least the volume paths/PUID/PGID/user variables and optionally anything else you need changed for your environment.  
+1. Make edits to at-least the volume paths/PUID/PGID/user variables and optionally anything else you need changed for your environment.  
 (I save all docker configs under `/opt/dockerconfigs`)  
 e.g. `mkdir /opt/dockerconfigs && cd /opt/dockerconfigs && mkdir grafana varken influxdb`
-3. Type `docker-compose up -d -f /path/to/docker-compose.yml` or if you are already in the folder just type `docker-compose up -d`
-4. Check that everything is running with `docker ps`
+1. Type `docker-compose up -d -f /path/to/docker-compose.yml` or if you are already in the folder just type `docker-compose up -d`
+1. Check that everything is running with `docker ps`
+1. Make the appropriate changes to the [[Configuration]] for your environment.
