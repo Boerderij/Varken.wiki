@@ -72,7 +72,7 @@
 
 ## `[influxdb]`
 * `port = <port for influx>`
-    * Example `port = 8686` 
+    * Example `port = 8086` 
 
 * `username = <username>`
     * Example `username = root` 
