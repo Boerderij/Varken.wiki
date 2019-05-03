@@ -15,6 +15,7 @@
 * [I imported the dashboard and it's all blank!](#grafana-q1)
 * [Are 3rd party dashboards supported?](#grafana-q2)
 * [Grafana with docker-compose will not start! It says "You may have issues with file permissions"!](#grafana-q3)
+* [What should my Influx datasource be configured to in Grafana?](#grafana-q4)
 
 ## UniFi
 
@@ -59,6 +60,15 @@ Note: Grafana is used in our examples but not required, nor packaged as part of 
 [World Map](https://grafana.com/plugins/grafana-worldmap-panel/installation) - `grafana-cli plugins install grafana-worldmap-panel`
 
 Restart Grafana after installing the panels. 
+
+#### <a id="grafana-q4">Q:</a> What should my Influx datasource be configured to in Grafana?
+**A:** Varken creates its own database called `varken`. You must configure your Influx datasource to point to that database. 
+
+Example:
+
+<img width="400" src="https://i.imgur.com/OLZs2ai.png">
+
+
 
 #### <a id="grafana-q2">Q:</a> Are 3rd party dashboards supported?
 **A:** We do not support troubleshooting 3rd party dashboards. We do provide [Official Example Dashboards](https://github.com/Boerderij/Varken/wiki/Installation#grafana). We recommend that you import this dashboard and use it as an example if you wish to create your own custom dashboard. 
