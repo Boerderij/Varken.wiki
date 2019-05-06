@@ -1,5 +1,4 @@
-## Welcome to the Varken Wiki!
-
+# NOTICE: The wiki has moved! Please head on over to [the new wiki](https://wiki.cajun.pro/books/varken/)
 Need to know how to install Varken?
 * [Installation](Installation)
 
